@@ -1,0 +1,44 @@
+# ─── Core ──────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+
+# ─── Database ──────────────────────────────
+sqlalchemy
+psycopg2-binary
+alembic
+
+# ─── Storage & Cloud ───────────────────────
+boto3
+
+# ─── Rate Limiting & Cache ─────────────────
+slowapi
+redis
+celery[redis]
+
+# ─── Auth ──────────────────────────────────
+passlib
+argon2-cffi
+python-jose[cryptography]
+
+# ─── Web Scraping ──────────────────────────
+httpx
+beautifulsoup4
+
+# ─── AI ────────────────────────────────────
+google-genai
+google-generativeai
+
+# ─── Image Processing & Rendering ─────────
+playwright
+jinja2
+Pillow
+colorthief
+rembg
+
+# ─── Background Jobs ──────────────────────
+apscheduler
+
+reportlab>=5.0.0

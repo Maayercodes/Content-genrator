@@ -1,0 +1,23 @@
+{
+  "name": "brandflux-promo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render BrandFluxPromo out/brandflux-promo.mp4 --codec h264",
+    "render:reel": "remotion render BrandFluxReel out/brandflux-tiktok-reel.mp4 --codec h264",
+    "render:both": "remotion render BrandFluxPromo out/brandflux-promo.mp4 --codec h264 && remotion render BrandFluxReel out/brandflux-tiktok-reel.mp4 --codec h264",
+    "render:gif": "remotion render BrandFluxPromo out/brandflux-promo.gif --codec gif --every-nth-frame 2"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.293",
+    "@remotion/player": "4.0.293",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.293"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.21",
+    "typescript": "^5.7.3"
+  }
+}
